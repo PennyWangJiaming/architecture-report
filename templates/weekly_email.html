@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>{{TITLE}}</title>
+  <style>
+    @media only screen and (max-width: 640px) {
+      .wrap { padding: 12px 8px !important; }
+      .header { padding: 22px 18px !important; }
+      .content { padding: 18px 16px 22px !important; }
+      .stat-cell { display: block !important; width: 100% !important; padding: 6px 0 !important; }
+      .col-buyer, .col-deadline { display: block !important; width: 100% !important; padding: 2px 0 !important; }
+      .items thead { display: none !important; }
+      .items tr { display: block !important; border-top: 1px solid #e7edf4 !important; padding: 10px 0 !important; }
+      .items td { display: block !important; border-top: none !important; padding: 2px 0 !important; width: auto !important; }
+      .items td.cell-title { font-size: 15px !important; padding-top: 6px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0;padding:0;background-color:#eef2f7;">
+  <div style="display:none;font-size:1px;color:#eef2f7;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;">
+    {{PREHEADER}}
+  </div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef2f7;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+        <table role="presentation" class="wrap" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:760px;margin:0 auto;">
+          <tr>
+            <td class="header" style="background-color:#17365d;color:#ffffff;padding:28px 32px;border-radius:12px 12px 0 0;">
+              <div style="font-size:12px;letter-spacing:2px;color:#a9c4e8;margin-bottom:8px;">每周项目信息汇总 · 北京</div>
+              <h1 style="margin:0;font-size:24px;line-height:1.35;font-weight:700;color:#ffffff;">{{TITLE}}</h1>
+              <div style="font-size:14px;color:#d5e2f3;margin-top:10px;">统计周期：{{PERIOD}}</div>
+            </td>
+          </tr>
+          <tr>
+            <td class="content" style="background-color:#ffffff;border:1px solid #dbe4ef;border-top:none;border-radius:0 0 12px 12px;padding:26px 32px 30px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;color:#22324a;">
+
+              {{OVERVIEW}}
+
+              {{SECTIONS}}
+
+              {{COVERAGE}}
+
+              <div style="margin-top:22px;padding-top:14px;border-top:1px solid #edf1f6;font-size:12px;color:#8795a8;line-height:1.7;">
+                {{GENERATED_AT}}<br>
+                本邮件由家庭自用的每周抓取脚本自动生成，仅汇总公开网页信息，不构成投标或投资建议；请以原文链接内容为准。
+              </div>
+            </td>
+          </tr>
+        </table>
+        <div style="text-align:center;font-size:12px;color:#8a97a8;margin-top:14px;line-height:1.6;">
+          北京工程咨询项目周报 · 自动发送
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

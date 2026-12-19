@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+config.yaml
+.scratch/
+# 与本项目无关的本地资料，不上传
+myeloma_watch/
+# data/ 里的运行产物默认不提交，但以下两个文件要进仓库：
+# sent.json 保存去重状态；last_run.txt 记录每次成功运行，顺便让 GitHub 定时任务保持活跃
+data/*
+!data/sent.json
+!data/last_run.txt

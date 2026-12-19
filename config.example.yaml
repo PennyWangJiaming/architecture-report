@@ -1,0 +1,47 @@
+# 北京工程咨询项目周报 · 配置模板
+#
+# 使用方法：复制本文件为 config.yaml，再按注释填写。
+# 注意：config.yaml 含邮箱授权码，不要发到群里，也不要上传到公开网盘/仓库。
+# 说明：先运行 `python weekly.py --dry-run` 看预览，不需要先填邮箱。
+
+mail:
+  # 发件邮箱的 SMTP 设置（QQ 邮箱示例；163 邮箱为 smtp.163.com；企业邮箱问管理员）
+  # 密码处填“邮箱授权码”，不是邮箱登录密码！获取方法见 README.md
+  smtp_host: smtp.qq.com
+  smtp_port: 465                  # 465 用 SSL；587 通常用 STARTTLS（把 use_ssl 改成 false）
+  use_ssl: true
+  username: your_account@qq.com   # 发件邮箱完整地址
+  password: ""                    # 邮箱授权码（不是登录密码）
+  from: your_account@qq.com       # 发件人地址，一般与 username 相同
+  to:                             # 收件人，可填多个；第一次建议先只填自己
+    - your_account@qq.com
+  subject_prefix: "北京工程咨询项目周报"
+  send_when_empty: true           # 本周 0 条新增时，是否仍发一封“无新增”邮件
+
+sources:
+  # only verified sources are listed here. 加新来源前先看 docs/sources.md。
+  - code: bj_ggzy                 # 北京市公共资源交易服务平台（招标公告/招标计划/资格预审/政府采购公告）
+    enabled: true
+  - code: bj_fgw                  # 北京市发改委（项目批复/行政许可公示）
+    enabled: true
+  - code: bj_ghzrzyw              # 北京市规自委（建设工程规划许可证/规划类公示）
+    enabled: true
+  - code: bj_zjw                  # 北京市住建委（施工许可信息）
+    enabled: true
+  - code: bj_jtw                  # 北京市交通委员会（招投标信息）
+    enabled: true
+  - code: bj_swj                  # 北京市水务局（政府采购招标公告）
+    enabled: true
+  # 如某个来源想额外放宽关键词（只对该来源生效），可以在该来源下加：
+  # - code: bj_zjw
+  #   enabled: true
+  #   extra_keywords: ["学校", "医院", "老旧小区"]
+
+filters:
+  keywords:                       # 标题包含任一关键词才进入周报
+    - 全过程工程咨询
+    - 全过程咨询
+    - 项目管理
+    - 代建
+  exclude_keywords: []            # 标题包含任一排除词则丢弃，例如 ["食材", "保洁"]
+  days: 7                         # 抓取最近几天发布的条目（含今天）

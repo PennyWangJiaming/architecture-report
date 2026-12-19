@@ -1,0 +1,793 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>北京市公共资源交易服务平台</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta HTTP-EQUIV="pragma" CONTENT="no-cache"> 
+<meta charset = "utf-8"/>
+<meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+<meta name="renderer" content="webkit|ie-comp|ie-stand"> 
+<meta http-equiv="X-UA-Compatible" content="chrome=1,IE=edge">
+<meta http-equiv="SiteName" content="北京市公共资源交易服务平台">
+<meta http-equiv="SiteDomain" content="https://ggzyfw.beijing.gov.cn">
+<meta http-equiv="SiteIDCode" content="1100000239">
+<meta http-equiv="ColumnName" content="中标结果">
+<meta http-equiv="ColumnDescription" content="主要发布工程建设类项目中标结果">
+<meta http-equiv="ColumnKeywords" content="工程建设、中标结果">
+<meta http-equiv="ColumnType" content="中标结果">
+
+<link rel="stylesheet" type="text/css" media="screen and (min-width: 720px)" href="/r/cms/cn.gov.bjggzyfw.www/css/style.css">
+<link rel="stylesheet" type="text/css" media="screen and (max-width: 719px)" href="/r/cms/cn.gov.bjggzyfw.www/css/style-m.css">
+
+<!--[if lt IE 9]>
+	<link rel="stylesheet" type="text/css" media="all" href="/cmsbj/r/cms/cn.gov.bjggzyfw.www/css/style.css"/>
+<![endif]-->
+
+
+<link rel="stylesheet" type="text/css" media="screen and (max-width: 719px)" href="/r/cms/cn.gov.bjggzyfw.www/css/mobile.css" />
+<script type="text/javascript" src="/r/cms/cn.gov.bjggzyfw.www/js/jquery.min.js"></script>
+<script type="text/javascript" src="/r/cms/cn.gov.bjggzyfw.www/js/jquery.format.js"></script>
+<script type="text/javascript" src="/r/cms/cn.gov.bjggzyfw.www/js/header.js"></script>
+
+<script type="text/javascript" src="/r/cms/cn.gov.bjggzyfw.www/js/video.min.js"></script>
+<link rel="stylesheet" type="text/css" href="/r/cms/cn.gov.bjggzyfw.www/css/video-js.min.css" />
+
+
+<script type="text/javascript" src="/r/cms/cn.gov.bjggzyfw.www/js/jquery.hiSlider.js"></script>
+<script type="text/javascript" src="/r/cms/cn.gov.bjggzyfw.www/js/controller.js"></script>
+<script type="text/javascript" src="/r/cms/ckplayer/ckplayer.js" ></script>
+<script src="/r/cms/ckplayer/offlights.js" type="text/javascript"></script>
+<script type="text/javascript" src="/r/cms/front.js"></script>
+<script type="text/javascript">
+$(function () {
+    if ($('.hotWordBanner').length > 0) {
+        var hotWordBanner = (function (externalO) {
+            var externalGo = true, _index = 0, externalO = '.' + externalO;
+            $(externalO).hide().children().hide();
+            function inside() {
+                $(externalO).eq(_index).children().first().fadeIn(function play() {
+                    $(this).next().fadeIn(play);
+                    if ($(this).index() == $(externalO).eq(_index).children().length - 1) {
+                        _index++;
+                        externalGo = true;
+                        setTimeout(playGo, 3000);
+                    }
+                    return 'slow';
+                })
+            }
+            function external() {
+                $(externalO).eq(_index).fadeIn('fast').siblings(externalO).hide(function () {
+                    externalGo = false;
+                    inside();
+                    return 0;
+                }).children().hide();
+
+            }
+            function playGo() {
+                if (externalGo == true) {
+                    _index >= $(externalO).length ? _index = 0 : "";
+                    external();
+                }
+            }
+            return playGo();
+        })('hotWordBanner');
+    }
+}
+)
+var selectDate='';
+var _vaq = _vaq || [];
+			_vaq.push(["setCookieDomain", "auto"]);
+			_vaq.push(['setPingTime',3000]);
+			_vaq.push(['enableHeat']);
+			_vaq.push(['trackPageView']);
+			(function() {
+			_vaq.push(['setSiteId',9080]);
+			var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0]; g.type='text/javascript';
+			g.defer=true; g.async=true; g.src='https://yhxw.tj.beijing.gov.cn/vas.js'; s.parentNode.insertBefore(g,s);
+			})();
+			
+			$(".btn-search").on("click", function() {
+			
+			
+			
+			var q = $(".searchAll").val();
+				var htmlRegExp = /<\[^>]*>/g;
+				if(htmlRegExp.test(q)){
+					alert("查询内容不能包含非法字符！");
+					return ;
+				}
+				if(q == "" || q == null || q == undefined){
+					alert("查询内容不能为空！");
+					return ;
+				}
+				
+//alert(selectDate)
+				if(selectDate==2){
+					var url ="http://www.beijing.gov.cn/so/s?tab=all&sourceCode=1100000239";
+					document.getElementById("search-form").action = url;
+					$(".searchAll").val($(".searchAll").val().trim().replace(/\s/g,""));
+					_vaq.push(['trackSiteSearch', $('.searchAll').val(), 'search', '1']);
+					$("#search-form").submit();
+				}else{
+				    
+					var url ="https://ggzyfw.beijing.gov.cn/elasticsearch/index.jsp";
+					document.getElementById("search-form").action = url;
+					$(".searchAll").val($(".searchAll").val().trim().replace(/\s/g,""));
+					_vaq.push(['trackSiteSearch', $('.searchAll').val(), 'search', '1']);
+					$("#search-form").submit();
+				}
+				
+			})
+			$(".searchAll").on("keydown", function(event) {
+				if (event.keyCode == 13) {
+					$(".btn-search").click();
+					return false;
+				}
+			})
+			
+			
+      function searchDo(the){
+        console.log(the.parentNode.querySelector('input').value)
+        console.log(selectDate)
+        // the.parentNode.querySelector('input').value;
+      }
+      function csShow(the){
+        if (the.querySelector('.cs_selectBox').style.display=='block') {
+          the.querySelector('.cs_selectBox').style.display='none';
+        }else{
+          the.querySelector('.cs_selectBox').style.display='block'
+        }
+        
+      }
+      // 获取下拉值
+      function csSelect(the,value,key){
+		the.parentNode.parentNode.parentNode.querySelector('span').innerText=the.innerText;
+        
+        selectDate=key;
+		
+      }
+
+// 导航展开收起
+// document.querySelector('.cs_mobile_nav')
+function navGo(item,key){
+  console.log('item',item.classList)
+  if (item.classList.value.indexOf('cs_mobile_nav_close')>-1) {
+    item.classList.remove('cs_mobile_nav_close');
+    item.classList.add('cs_mobile_nav_open');
+  }else{
+    item.classList.remove('cs_mobile_nav_open');
+    item.classList.add('cs_mobile_nav_close');
+  }
+  console.log('key',key)
+}
+
+
+	// 导航展开收起
+	function turnFn(){
+	  var doc=document.querySelector('.cs_mobile_height')
+	  if (doc.classList.value.indexOf('cs_mobile_nav_close')>-1) {
+	    doc.classList.remove('cs_mobile_nav_close');
+	    doc.classList.add('cs_mobile_nav_open');
+	  }else{
+	    doc.classList.remove('cs_mobile_nav_open');
+	    doc.classList.add('cs_mobile_nav_close');
+	  }
+	}
+</script>
+
+</head>
+<body>
+
+	<!--header---开始-->
+	 
+	<!--header---结束-->
+
+
+
+
+
+			 <!-- 1级栏目  -->
+			 <!-- 2级栏目 -->
+			 <!-- 3级栏目 -->
+<script type="text/javascript" src="/r/cms/cn.gov.bjggzyfw.www/js/query.js"></script>
+<script type="text/javascript">
+	$(function() {
+		Cms.channelViewCount("https://ggzyfw.beijing.gov.cn/cmsbj","124");
+		Cms.siteFlow("https://ggzyfw.beijing.gov.cn/cmsbj", location.href, document.referrer,"true");
+		$("#cmsContent").css("display","block");
+		$("#esContents").css("display","none");
+	});
+</script>
+<!--主体内容--开始-->
+<div class="content clearfix">
+	<div class="panel-search">
+		<ul class="xwzx-nav panel-search-jrgg">
+			<li class="nav01 on" val="xwzx1"> <a href="/jyxxggjtbyqs/index.html">公告公示</a></li>
+			<li class="nav02" val="xwzx2"> <a href="/jrkb01/index.html">今日开标</a></li>  			
+			<li class="nav03" val="xwzx3"> <a href="/xmcgxqgg/index.html">政府集中采购</a></li> 
+		</ul>
+		<script>
+			$(".xwzx-nav li").on("click", function() {
+				$(this).siblings().removeClass("on");
+				$(this).addClass("on");
+			})
+		</script>
+		<div class="sxtj_selected" >
+			<span class="sxtj_sub_title">业务类型：</span>
+			<ul class="panel-tab" style="overflow: hidden">
+				<li data-var="tab-gcjs" class="tab-gcjs on"  class="tab-gcjs"  data-href="/jyxxggjtbyqs/index.html">
+					工程建设
+				</li>
+				<li data-var="tab-zfcg"   class="tab-zfcg" data-href="/jyxxcggg/index.html">
+					政府采购
+				</li>
+				<li data-var="tab-tdkyq"   class="tab-tdkyq" data-href="/zpgcrgg/index.html">
+					土地使用权
+				</li>
+				<li data-var="tab-gycq"   class="tab-gycq" data-href="/jyxxswzcgpplxx/index.html">
+					国有产权
+				</li>
+				<li data-var="tab-kyq"   class="tab-kyq" data-href="/jyxxkyqcrgg/index.html">
+					矿业权
+				</li>
+				<li data-var="tab-tpf"  class="tab-tpf" data-href="/jyxxtpfjyjg/index.html">
+					碳排放权
+				</li>
+				<li data-var="tab-nccq"  class="tab-nccq" data-href="/jyxxnccqzbgg/index.html">
+					农村产权
+				</li>
+				<!-- <li data-var="tab-rjxx"   class="tab-rjxx" data-href="/jyxxrjxxzbgg/index.html" >
+					软件和信息服务
+				</li> -->
+				<li data-var="tab-gkbx"  class="tab-gkbx" data-href="/bxggktbx/index.html" >
+					比选采购
+				</li>
+				 <li data-var="tab-qt"   class="tab-yycg" data-href="/jyxxqtjygg/index.html" style="margin-right: 0 !important;">
+					其他
+				</li>
+			</ul>
+		</div>
+		<ul class="panel-tab2 clearfix" >
+			
+			
+			<li style="border-bottom: 1px dashed #CCCCCC;">
+					<div class="title">公示类型：</div>
+				<ul class="panel-search2">
+								<li style="padding-left:9px;padding-right:3px;" class=""  >
+					 <a href="/jyxxgcjszbjh/index.html">招标计划</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxggjtbyqs/index.html">招标公告</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxgcjsgzgg/index.html">更正公告</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxgcjszsgs/index.html">合格申请人公示</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxzbhxrgs/index.html">中标候选人公示</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxgcjszbyx/index.html">拟定中标人公示</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="on">
+					 <a href="/jyxxzbgg/index.html">中标结果</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxgcjszzgg/index.html">终止公告</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxgcjshtgs/index.html">合同公示</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxgcjsbggs/index.html">变更公示</a></li> 
+								<li style="padding-left:3px;padding-right:3px;" class="">
+					 <a href="/jyxxgcjsjsgs/index.html">决算公示</a></li> 
+				</ul>
+			</li>
+			
+			<li id="tab-gcjs" style="border-bottom: 1px dashed #CCCCCC;">
+				<div class="title">项目类型：</div>
+				<ul class="panel-search2" id="extId">
+					<li  val='A01'>房屋建筑</li>
+					<li  val='A02'>市政</li>
+						<li  val='A03'>公路</li>
+						<li  val='A04'>铁路</li>
+						<li  val='A07'>水利</li>
+						<li  val='A98'>园林绿化</li>
+						<li  val='A97'>勘察设计</li>
+						<li  val='A99'>其他</li>
+				</ul>
+			</li>
+			
+			<li style="border-bottom: 1px dashed #CCCCCC;display: none;" id="glId">
+				<div class="title">公路类型：</div>
+				<ul class="panel-search2" id="extId4">
+					<li  val='1'>公路建设</li>
+					<li  val='2'>公路养护</li>
+					<li  val='3'>城市道路养护</li>
+					<!-- 2023年4月3日16:30:03  宣培确认隐藏掉 -->
+					<!--<li  val='4'>路网设施建设与运维</li>
+					<li  val='9'>其他</li> -->
+				</ul>
+			</li>
+			
+			<!-- 碳排放去掉时间选项 -->
+				<li id="tab-zfcg" style="border-bottom: 1px dashed #CCCCCC;">
+				    <div class="title">发布时间：</div>
+				    <ul class="panel-search2" id="extId3">
+					     <li  val='3'>近三天</li>
+					     <li  val='7'>近七天</li>
+					     <li  val='30'>近三十天</li>
+			     	</ul>
+			    </li>
+		</ul>
+		<script>
+			$(".panel-search li").on("click", function(e) {
+				e.stopPropagation();
+				if($(this).hasClass("disabled")){
+					return false;
+				}
+				$(this).siblings().removeClass("on");
+				$(this).addClass("on");
+				$(this).parent().siblings().removeClass("on");
+				
+			})
+			$(".panel-tab >li").on("click", function(e) {
+				e.stopPropagation();
+				if($(this).hasClass("disabled")){
+					return false;
+				}
+				var url=$(this).attr("data-href");
+				window.location.href=url;
+			})
+			
+		</script>
+		<form action="https://ggzyfw.beijing.gov.cn/elasticsearch/index.jsp" id="qform" method="get" target="_blank">
+			<input type="hidden" name="c1" value="jyxx" />
+			<input type="hidden" name="c2" id="c2" value="jyxxgcjs"/>
+			<input type="hidden" name="c3" id="c3" value="jyxxzbgg"/>
+			<input type="hidden" name="c4" id="c4" value=""/>
+			<input type="hidden" name="e" id="e" value=""  />
+			<input type="hidden" name="ext8" id="ext8" value=""  />
+			<input type="hidden" name="inDates" id="inDates" value=""  />
+			<input type="hidden" id="channelId" name="channelId" value="124"/>
+	        <div class="content-search">
+	            <input class="content-search1" placeholder="请输入关键字"  type="text" id="queryString" name="q"  value="" > 
+	            <div class="content-search2"  id="search_btn">检索</div>
+	        </div>
+		</form>
+	</div>
+	<div class="panel-search-m" >
+		<div class="panel-search-m-scroll">
+			<ul class="xwzx-nav panel-search-jrgg xwzx-nav-common">
+				<li class="nav04 on" val="xwzx1"> <a href="/jyxxggjtbyqs/index.html">公告公示</a></li>
+				<li class="nav02" val="xwzx2"> <a href="/jrkb01/index.html">今日开标</a></li>  			
+				<li class="nav03" val="xwzx3"> <a href="/xmcgxqgg/index.html">政府集中采购</a></li> 
+			</ul>
+		</div>
+		<script>
+			$(".xwzx-nav li").on("click", function() {
+				$(this).siblings().removeClass("on");
+				$(this).addClass("on");
+			})
+		</script>
+		<div>
+			<label>行业类型 :</label>
+			<select id="selHylx">
+				<option  selected="selected"  value="/jyxxggjtbyqs/index.html">工程建设</option>
+				<option  value="/jyxxcggg/index.html">政府采购</option>
+				<option  value="/zpgcrgg/index.html">土地使用权</option>
+				<option  value="/jyxxswzcgpplxx/index.html">国有产权</option>
+				<option  value="/jyxxkyqcrgg/index.html">矿业权</option>
+				<!-- <option  value="/jyxxrjxxzbgg/index.html">软件和信息化服务</option> -->
+				<option  value="/jyxxnccqzbgg/index.html">农村产权</option>
+				<option  value="/bxggktbx/index.html">比选采购</option>
+				<option  value="/jyxxqtjygg/index.html">其他</option>
+				
+			</select>
+		</div>
+													<div>
+						<label>公示类型 :</label>
+					<select id="selGslx">
+
+							<option value="/jyxxgcjszbjh/index.html"> 招标计划</option> 
+
+							<option value="/jyxxggjtbyqs/index.html"> 招标公告</option> 
+
+							<option value="/jyxxgcjsgzgg/index.html"> 更正公告</option> 
+
+							<option value="/jyxxgcjszsgs/index.html"> 合格申请人公示</option> 
+
+							<option value="/jyxxzbhxrgs/index.html"> 中标候选人公示</option> 
+
+							<option value="/jyxxgcjszbyx/index.html"> 拟定中标人公示</option> 
+							<option selected="selected" value="/jyxxzbgg/index.html"> 中标结果</option> 
+
+							<option value="/jyxxgcjszzgg/index.html"> 终止公告</option> 
+
+							<option value="/jyxxgcjshtgs/index.html"> 合同公示</option> 
+
+							<option value="/jyxxgcjsbggs/index.html"> 变更公示</option> 
+
+							<option value="/jyxxgcjsjsgs/index.html"> 决算公示</option> 
+					</select>
+				</div>
+			
+		<!--  -->
+		<div>
+			<form action="https://ggzyfw.beijing.gov.cn/cmsbj/queryContent_jyxx.jspx" id="qform-m" target="_self"  method="get">
+			<div class="content-search">
+				<input class="content-search1" type="text"
+					id="title-m" name="title" placeholder="请输入关键字" >
+				<div class="content-search2" id="search_btn-m">检索</div>
+				<input type="hidden" id="channelId-m" name="channelId"
+					value="124" />
+				<input type="hidden" value="" name="e" id="e-m" />
+			</div>
+			</form>
+		</div>
+	</div>
+	<div class="sitemap">
+		<a href="/index.html"><img class="home"
+			src="/r/cms/cn.gov.bjggzyfw.www/images/home.png" />首页</a> > 公告公示 > 工程建设  > 中标结果
+		<script>
+			$(function() {
+				var path = "jyxx";
+				$(".mainbar li").removeClass("on");
+				$("#menu-" + path).addClass("on");
+			})
+			$("#search_btn").on("click", function() {
+				$("#qform").attr("action","https://ggzyfw.beijing.gov.cn/elasticsearch/index.jsp");
+				$("#qform").attr("target","_blank");
+				if(validate()){
+					$("#qform").submit();
+				}
+			});
+			function validate(){
+				var channelId=$("#channelId").val();
+				var c1 = $("#c1").val();
+				var c2 = $("#c2").val();
+				var c3 = $("#c3").val();
+				var c4 = $("#c4").val();
+				var e = $("#e").val();
+				var ext8 = $("#ext8").val();
+				//验证栏目Id
+				if(!isChannelId(channelId)){
+					alert("channelId参数值非法！");
+					return false;
+				}
+				if(c1!=""&&!isEnglish(c1)){
+					alert("c1参数值非法！");
+					return false;
+				}
+				if(c2!=""&&!isEnglish(c2)){
+					alert("c2参数值非法！");
+					return false;
+				}
+				if(c3!=""&&!isEnglish(c3)){
+					alert("c3参数值非法！");
+					return false;
+				}
+				if(c4!=""&&!isEnglish(c4)){
+					alert("c4参数值非法！");
+					return false;
+				}
+				if(e!=""&&!isEnglish(e)){
+					alert("e参数值非法！");
+					return false;
+				}
+				if(ext8!=""&&!isEnglish(ext8)){
+					alert("ext8参数值非法！");
+					return false;
+				}
+				var queryString = $("#queryString").val();
+				var htmlRegExp = /<[^>]+>/g;
+				if(htmlRegExp.test(queryString)){
+					alert("查询内容不能包含无效字符！");
+					return false;
+				}
+				return true;
+			}
+			function isChannelId(str) {
+			    var reg=/^[0-9]+$/;   /*定义验证表达式*/
+			    return reg.test(str);     /*进行验证*/
+			}
+			function isEnglish(str){
+				var reg=/^[A-Za-z0-9]+$/;
+				 return reg.test(str);
+			}
+			$(".content-search1").on("keydown", function(event) {
+				if (event.keyCode == 13) {
+					$("#search_btn").click();
+					return false;
+				}
+			})
+			
+			$("#extId li,#extId2 li,#extId5 li").click(function(){
+				
+				if($(this).hasClass("disabled")){
+					return;
+				}
+				$(this).siblings().removeClass("on");
+				$(this).addClass("on");
+				$("#e").val($(this).attr("val")); 
+				if("A03" == $("#e").val()){
+					$("#inDates").val("500"); 
+					if($("#channelId").val()!="284"){
+						$("#glId").css("display","block");
+					}else{
+						$("#glId").css("display","none");
+					}
+				}else{
+					$("#inDates").val(""); 
+					$("#glId").css("display","none");
+				}
+				
+				$("#ext8").val(""); 
+				$("#extId4 li").siblings().removeClass("on");
+				
+				
+				$("#extId3 li").siblings().removeClass("on");
+				getData();
+			});
+			$("#extId3 li").click(function(){
+				
+				if($(this).hasClass("disabled")){
+					return;
+				}
+				$(this).siblings().removeClass("on");
+				$(this).addClass("on");
+				$("#inDates").val($(this).attr("val")); 
+				
+				getData();
+			});
+			
+			$("#extId4 li").click(function(){
+				if($(this).hasClass("disabled")){
+					return;
+				}
+				$(this).siblings().removeClass("on");
+				$(this).addClass("on");
+				$("#ext8").val($(this).attr("val")); 
+				
+				$("#inDates").val("500"); 
+				$("#extId3 li").siblings().removeClass("on");
+				
+				getData();
+			});
+			
+			$("#selHylx,#selGslx").on("change",function(){
+				location.href=$(this).val();
+			})
+			$("#selXmlx").on("change",function(){
+				$("#e-m").val($(this).val()); 
+				$("#qform-m").submit();
+			})
+			$("#search_btn-m").on("click", function() {
+				var channelId=$("#channelId-m").val();
+				var title = $("#title-m").val();
+				var e = $("#e-m").val();
+				//验证栏目Id
+				if(!isChannelId(channelId)){
+					alert("channelId参数值非法！");
+					return ;
+				}
+				if(e!=""&&!isEnglish(e)){
+					alert("e参数值非法！");
+					return false;
+				}
+				var htmlRegExp = /<[^>]+>/g;
+				if(htmlRegExp.test(title)){
+					alert("查询内容不能包含无效字符！");
+					return ;
+				}
+				$("#qform-m").submit();
+			}); 
+			
+			
+		</script>
+	</div>
+	<div class="content-list" id="cmsContent">
+		<div class="content-title2">公告公示</div>
+		<ul class="article-listjy2">
+		
+				<div class="tr-jyxmmc">项目名称</div>
+				<!-- <div class="tr-jysc">公告首次发布日期</div> -->
+				<div class="tr-jyfbrq">发布日期</div>
+				<hr style="text-align:left !important;position:relative;width: 100%;border-bottom: 1px;">
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261219/5842978.html" title="首都师范大学未来实验学校扩建项目中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【房山区】[S110000A001044661001]</p >
+				首都师范大学未来实验学校扩建项目中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-19</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261219/5842960.html" title="房山区琉璃河镇中心区洄城等5村棚户区改造土地开发五片区项目FS06-0201街区6003地块二类居住用地项目中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【房山区】[S110000A001037976004]</p >
+				房山区琉璃河镇中心区洄城等5村棚户区改造土地开发五片区项目FS06-0201街区6003地块二类居住用地项目中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-19</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261219/5842957.html" title="清华大学国重附属学校项目（监理）中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【昌平区】[S110000A001045302001]</p >
+				清华大学国重附属学校项目（监理）中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-19</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261219/5842956.html" title="清华大学国重附属学校项目中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【昌平区】[S110000A001045302002]</p >
+				清华大学国重附属学校项目中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-19</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261219/5842949.html" title="北京师范大学昌平校园F区公共教研楼及操场看台项目中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【昌平区】[S110000A001045052001]</p >
+				北京师范大学昌平校园F区公共教研楼及操场看台项目中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-19</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261219/5842922.html" title="四季青体育中心项目中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【海淀区】[S110000A001045094002]</p >
+				四季青体育中心项目中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-19</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261218/5842360.html" title="海淀区海绵城市建设小区雨水花园建设及海绵化改造工程(2025年)（监理）中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【海淀区】[S110000A001045271003]</p >
+				海淀区海绵城市建设小区雨水花园建设及海绵化改造工程(2025年)（监理）中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-18</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261218/5842178.html" title="鲁店北路（五环路-长营路）道路工程（二标段）（施工）中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【朝阳区】[S110000A001044649005]</p >
+				鲁店北路（五环路-长营路）道路工程（二标段）（施工）中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-18</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261218/5841901.html" title="津山线包官营站联锁设备大修工程施工总价承包中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【市级】[S110000A001045526001]</p >
+				津山线包官营站联锁设备大修工程施工总价承包中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-18</p></div>
+							
+			</li>
+			<li>
+				<a target="_blank" href="/jyxxzbgg/20261218/5841902.html" title="北京大兴国际机场临空经济区(北京部分)起步区一期安置房及非经营性配套设施项目(DX12-0103-062地块)(062-1#住宅楼等14项)弱电工程中标结果公告" class="divtitlejy">
+				<span style="overflow: auto;text-overflow: ellipsis;"><p style="float: left;">【大兴区】[S110000A001034850040]</p >
+				北京大兴国际机场临空经济区(北京部分)起步区一期安置房及非经营性配套设施项目(DX12-0103-062地块)(062-1#住宅楼等14项)弱电工程中标结果公告</a>
+				</span>
+				<div class="list-times1" style="width: 100px;text-indent: 30px;text-align: right;"><p style="float: right;">2026-12-18</p></div>
+							
+			</li>
+		</ul>
+		<div class="clear-10"></div>
+		<div class="pagesite">
+<div class="pages">
+
+<ul class="pages-list">
+ 	
+		<li style="background: none !important;"><a href="###" style="color:#666;">共742条记录 1/75页</a></li>
+	 		
+          <!--  			
+	           <li  class="selected" ><a href="###" onclick="location.href=encodeURI('index.html');">1</a></li>
+	           <li ><a href="###" onclick="location.href=encodeURI('index_2.html');">2</a></li>
+	           <li ><a href="###" onclick="location.href=encodeURI('index_3.html');">3</a></li>
+	           <li ><a href="###" onclick="location.href=encodeURI('index_4.html');">4</a></li>
+	           <li ><a href="###" onclick="location.href=encodeURI('index_5.html');">5</a></li>
+           <li><a href="###">...</a></li>
+            -->
+
+           		<li><a href="###" onclick="location.href=encodeURI('index_2.html');">下一页</a></li>
+           <li style="background: none !important;color:#666;">
+				&nbsp;第<select onChange="if(this.value==1){location.href=encodeURI('index.html')}else{location.href=encodeURI('index_'+this.value+'.html')}this.disabled='disabled'">
+			  <option value="1" selected="selected">1</option>
+			  <option value="2" >2</option>
+			  <option value="3" >3</option>
+			  <option value="4" >4</option>
+			  <option value="5" >5</option>
+			  <option value="6" >6</option>
+			  <option value="7" >7</option>
+			  <option value="8" >8</option>
+			  <option value="9" >9</option>
+			  <option value="10" >10</option>
+			  <option value="11" >11</option>
+			  <option value="12" >12</option>
+			  <option value="13" >13</option>
+			  <option value="14" >14</option>
+			  <option value="15" >15</option>
+			  <option value="16" >16</option>
+			  <option value="17" >17</option>
+			  <option value="18" >18</option>
+			  <option value="19" >19</option>
+			  <option value="20" >20</option>
+			  <option value="21" >21</option>
+			  <option value="22" >22</option>
+			  <option value="23" >23</option>
+			  <option value="24" >24</option>
+			  <option value="25" >25</option>
+			  <option value="26" >26</option>
+			  <option value="27" >27</option>
+			  <option value="28" >28</option>
+			  <option value="29" >29</option>
+			  <option value="30" >30</option>
+			  <option value="31" >31</option>
+			  <option value="32" >32</option>
+			  <option value="33" >33</option>
+			  <option value="34" >34</option>
+			  <option value="35" >35</option>
+			  <option value="36" >36</option>
+			  <option value="37" >37</option>
+			  <option value="38" >38</option>
+			  <option value="39" >39</option>
+			  <option value="40" >40</option>
+			  <option value="41" >41</option>
+			  <option value="42" >42</option>
+			  <option value="43" >43</option>
+			  <option value="44" >44</option>
+			  <option value="45" >45</option>
+			  <option value="46" >46</option>
+			  <option value="47" >47</option>
+			  <option value="48" >48</option>
+			  <option value="49" >49</option>
+			  <option value="50" >50</option>
+			  <option value="51" >51</option>
+			  <option value="52" >52</option>
+			  <option value="53" >53</option>
+			  <option value="54" >54</option>
+			  <option value="55" >55</option>
+			  <option value="56" >56</option>
+			  <option value="57" >57</option>
+			  <option value="58" >58</option>
+			  <option value="59" >59</option>
+			  <option value="60" >60</option>
+			  <option value="61" >61</option>
+			  <option value="62" >62</option>
+			  <option value="63" >63</option>
+			  <option value="64" >64</option>
+			  <option value="65" >65</option>
+			  <option value="66" >66</option>
+			  <option value="67" >67</option>
+			  <option value="68" >68</option>
+			  <option value="69" >69</option>
+			  <option value="70" >70</option>
+			  <option value="71" >71</option>
+			  <option value="72" >72</option>
+			  <option value="73" >73</option>
+			  <option value="74" >74</option>
+			  <option value="75" >75</option>
+			</select>页
+			</li>
+ </ul>
+
+</div>
+<script>
+	$(".pages-list li").each(function() {
+		var eachChild = $(this);
+		if(eachChild.text()==1) {
+			eachChild.addClass("selected");
+		}
+	});
+</script>
+
+
+</div>
+	</div>
+	<!-- 全文检索列表页 -->
+	<div class="content-list" id="esContents">
+		<div id="esContent"></div>
+		<div class="clear-10"></div>
+		<div class="pagesite" id="pagesiteId"></div>		
+	</div>
+	</div>
+﻿<!--footer---开始-->
+<script type="text/javascript" src="/r/cms/cn.gov.bjggzyfw.www/js/footer.js"></script>
+</body></html>
