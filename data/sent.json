@@ -1,0 +1,82 @@
+{
+  "sent": {
+    "1fbfde214f719a0e39de4059f0e1455326a87239a6dfc0d7b122effb8d8620e7": {
+      "buyer": "",
+      "content_hash": "8764d06529d62863cb915cbb9fadab490d9246d3c4da2afb824601530ff9cb64",
+      "deadline": "",
+      "notice_type": "招标公告",
+      "publish_date": "2026-12-15",
+      "sent_at": "2026-12-20T01:10:52+08:00",
+      "source": "bj_ggzy",
+      "title": "新建漳州至汕头高速铁路（福建段）委托代建工程中标结果公告",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261215/5826738.html"
+    },
+    "4d1f170cb82fca23f76a93143a7d073c0cb98a6fa97a8475e3b63b1a857666bf": {
+      "buyer": "",
+      "content_hash": "20cbc062c9f50135f152075317aed740a9d24eba9b097872ee1631922cc8958b",
+      "deadline": "",
+      "notice_type": "招标公告",
+      "publish_date": "2026-12-15",
+      "sent_at": "2026-12-20T01:10:52+08:00",
+      "source": "bj_ggzy",
+      "title": "新建南通至宁波高速铁路苏州北代建段国铁集团管理甲供物资（GIS开关柜等）招标中标结果公告",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261215/5826145.html"
+    },
+    "5fe530635bfb385900a19e0180c931d53b0422fee3d8f15d9d6fba1a8e2c06e8": {
+      "buyer": "",
+      "content_hash": "20cbc062c9f50135f152075317aed740a9d24eba9b097872ee1631922cc8958b",
+      "deadline": "",
+      "notice_type": "招标公告",
+      "publish_date": "2026-12-15",
+      "sent_at": "2026-12-20T01:10:52+08:00",
+      "source": "bj_ggzy",
+      "title": "新建南通至宁波高速铁路苏州北代建段国铁集团管理甲供物资（GIS开关柜等）招标中标结果公告",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261215/5826139.html"
+    },
+    "6c6a160fbd5cd5dc8ae71641a9fff22418da0d3aa1a1bfc7c4304a0b31840827": {
+      "buyer": "",
+      "content_hash": "20cbc062c9f50135f152075317aed740a9d24eba9b097872ee1631922cc8958b",
+      "deadline": "",
+      "notice_type": "招标公告",
+      "publish_date": "2026-12-15",
+      "sent_at": "2026-12-20T01:10:52+08:00",
+      "source": "bj_ggzy",
+      "title": "新建南通至宁波高速铁路苏州北代建段国铁集团管理甲供物资（GIS开关柜等）招标中标结果公告",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261215/5826150.html"
+    },
+    "7c6e4e4715b04297041461dfbeb21f117b004d5332583a64e601e9e79b7793b0": {
+      "buyer": "",
+      "content_hash": "20cbc062c9f50135f152075317aed740a9d24eba9b097872ee1631922cc8958b",
+      "deadline": "",
+      "notice_type": "招标公告",
+      "publish_date": "2026-12-15",
+      "sent_at": "2026-12-20T01:10:52+08:00",
+      "source": "bj_ggzy",
+      "title": "新建南通至宁波高速铁路苏州北代建段国铁集团管理甲供物资（GIS开关柜等）招标中标结果公告",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261215/5826143.html"
+    },
+    "e1cb258bcb83cb051a5a284daeb6e35a7585ec74ba663b5d04e369b7888dfb7e": {
+      "buyer": "",
+      "content_hash": "20cbc062c9f50135f152075317aed740a9d24eba9b097872ee1631922cc8958b",
+      "deadline": "",
+      "notice_type": "招标公告",
+      "publish_date": "2026-12-15",
+      "sent_at": "2026-12-20T01:10:52+08:00",
+      "source": "bj_ggzy",
+      "title": "新建南通至宁波高速铁路苏州北代建段国铁集团管理甲供物资（GIS开关柜等）招标中标结果公告",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261215/5826144.html"
+    },
+    "e9dc5c3fb7c32323e84da49b3937e9b3ff111e284a27fb0243771ac1e145f29b": {
+      "buyer": "",
+      "content_hash": "20cbc062c9f50135f152075317aed740a9d24eba9b097872ee1631922cc8958b",
+      "deadline": "",
+      "notice_type": "招标公告",
+      "publish_date": "2026-12-15",
+      "sent_at": "2026-12-20T01:10:52+08:00",
+      "source": "bj_ggzy",
+      "title": "新建南通至宁波高速铁路苏州北代建段国铁集团管理甲供物资（GIS开关柜等）招标中标结果公告",
+      "url": "https://ggzyfw.beijing.gov.cn/jyxxzbgg/20261215/5826126.html"
+    }
+  },
+  "version": 1
+}
